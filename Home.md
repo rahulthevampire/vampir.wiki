@@ -25,8 +25,7 @@
             <h5>rahul63861415@24gmail.com
             </h5>
             <h3>PHONEnumber</h3>
-            <h5>9455491256 <br>
-                6386141524
+            
             </h5>
             </div>
         </div>
